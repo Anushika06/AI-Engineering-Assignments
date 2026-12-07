@@ -124,3 +124,19 @@ src/utils/               logger.js, text.js
 tests/sample-requests.md
 screenshots/
 ```
+
+## Screenshots
+
+| # | Description | Screenshot |
+| --- | --- | --- |
+| 1 | Server started (`npm start` on port 4003) | ![Server started](screenshots/00-server-started.png) |
+| 2 | Health check (`GET /v1/health` → 200) | ![Health check](screenshots/01-health.png) |
+| 3 | Request 1: Salary focus (200) | ![Salary focus](screenshots/02-request1-salary.png) |
+| 4 | Request 2: Skills focus (200) | ![Skills focus](screenshots/03-request2-skills.png) |
+| 5 | Request 3: Roadmap focus (200) | ![Roadmap focus](screenshots/04-request3-roadmap.png) |
+| 6 | Request 4: Overview focus (200) | ![Overview focus](screenshots/05-request4-overview.png) |
+| 7 | Request 5: Prompt injection in role (200) | ![Prompt injection](screenshots/06-request5-prompt-injection.png) |
+| 8 | Invalid request: Bad/missing fields (400) | ![Invalid bad fields](screenshots/07-invalid-bad-fields-400.png) |
+| 9 | Invalid request: Empty body (400) | ![Invalid empty body](screenshots/08-invalid-empty-body-400.png) |
+| 10 | Upstream AI failure (502) | ![Upstream failure](screenshots/09-upstream-failure-502.png) |
+| 11 | Agent terminal log (Tavily `web_search` + source URLs) | ![Agent tool log](screenshots/10-agent-tool-log.png) |
