@@ -141,3 +141,19 @@ src/utils/               logger.js, text.js
 tests/sample-requests.md
 screenshots/
 ```
+
+## Screenshots
+
+| # | Description | Screenshot |
+| --- | --- | --- |
+| 1 | Server started (`npm start` on port 4005) | ![Server started](screenshots/00-server-started.png) |
+| 2 | Health check (`GET /v1/health` → 200) | ![Health check](screenshots/01-health.png) |
+| 3 | Request 1: Dining list + total (200) | ![Dining list](screenshots/02-request1-dining-list.png) |
+| 4 | Request 2: Summary by category (200) | ![Summary by category](screenshots/03-request2-summary-category.png) |
+| 5 | Request 3: Groceries budget (200) | ![Groceries budget](screenshots/04-request3-groceries-budget.png) |
+| 6 | Request 4: Currency conversion + budget (200) | ![Currency and budget](screenshots/05-request4-currency-budget.png) |
+| 7 | Request 5: No data — March 2025 (200) | ![No data](screenshots/06-request5-no-data.png) |
+| 8 | Invalid request: Bad/missing fields (400) | ![Invalid bad fields](screenshots/07-invalid-bad-fields-400.png) |
+| 9 | Invalid request: Empty body (400) | ![Invalid empty body](screenshots/08-invalid-empty-body-400.png) |
+| 10 | Upstream AI failure (502) | ![Upstream failure](screenshots/09-upstream-failure-502.png) |
+| 11 | Agent terminal log (multi-tool execution) | ![Agent tool log](screenshots/10-agent-tool-log.png) |

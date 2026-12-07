@@ -140,7 +140,7 @@ export const convertCurrencyTool = tool(async (input) => JSON.stringify(convertC
     `Convert an amount between currencies using a fixed rate table. Supported codes: ${currencyCodes.join(', ')}. ` +
     'Rates are static demo values, not live rates.',
   schema: z.object({
-    amount: z.number().positive().describe('Amount to convert; must be greater than zero.'),
+    amount: z.number().min(0.01).describe('Amount to convert; must be greater than zero.'),
     from: z.enum(currencyCodes).describe('Currency code to convert from.'),
     to: z.enum(currencyCodes).describe('Currency code to convert to.'),
   }),
