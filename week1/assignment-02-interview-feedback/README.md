@@ -120,3 +120,18 @@ src/utils/                  logger.js, text.js
 tests/sample-requests.md
 screenshots/
 ```
+
+## Screenshots
+
+| # | Description | Screenshot |
+| --- | --- | --- |
+| 1 | Server started (`npm start` on port 4002) | ![Server started](screenshots/00-server-started.png) |
+| 2 | Health check (`GET /v1/health` → 200) | ![Health check](screenshots/01-health.png) |
+| 3 | Request 1: Strong answer (high score, 200) | ![Strong answer](screenshots/02-request1-strong-answer.png) |
+| 4 | Request 2: Vague answer (low score, 200) | ![Vague answer](screenshots/03-request2-vague-answer.png) |
+| 5 | Request 3: No `skillsToAssess` field (200) | ![No skills field](screenshots/04-request3-no-skills.png) |
+| 6 | Request 4: Prompt injection in answer (200) | ![Prompt injection](screenshots/05-request4-prompt-injection.png) |
+| 7 | Request 5: Additional request (200) | ![Additional request](screenshots/06-request5-additional.png) |
+| 8 | Invalid request: Bad/missing fields (400) | ![Invalid bad fields](screenshots/07-invalid-bad-fields-400.png) |
+| 9 | Invalid request: Empty body (400) | ![Invalid empty body](screenshots/08-invalid-empty-body-400.png) |
+| 10 | Upstream AI failure (502) | ![Upstream failure](screenshots/09-upstream-failure-502.png) |
