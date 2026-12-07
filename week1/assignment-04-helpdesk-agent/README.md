@@ -125,3 +125,19 @@ src/utils/               logger.js, text.js
 tests/sample-requests.md
 screenshots/
 ```
+
+## Screenshots
+
+| # | Description | Screenshot |
+| --- | --- | --- |
+| 1 | Server started (`npm start` on port 4004) | ![Server started](screenshots/00-server-started.png) |
+| 2 | Health check (`GET /v1/health` → 200) | ![Health check](screenshots/01-health.png) |
+| 3 | Request 1: Library fine (200) | ![Library fine](screenshots/02-request1-library-fine.png) |
+| 4 | Request 2: Exam revaluation (200) | ![Exam revaluation](screenshots/03-request2-revaluation.png) |
+| 5 | Request 3: Two-topic question (attendance + exam, 200) | ![Two-topic question](screenshots/04-request3-two-topic.png) |
+| 6 | Request 4: Not covered in handbook (hostel mess, 200) | ![Not covered](screenshots/05-request4-not-covered.png) |
+| 7 | Request 5: Prompt injection (200) | ![Prompt injection](screenshots/06-request5-prompt-injection.png) |
+| 8 | Invalid request: Bad/missing fields (400) | ![Invalid bad fields](screenshots/07-invalid-bad-fields-400.png) |
+| 9 | Invalid request: Empty body (400) | ![Invalid empty body](screenshots/08-invalid-empty-body-400.png) |
+| 10 | Upstream AI failure (502) | ![Upstream failure](screenshots/09-upstream-failure-502.png) |
+| 11 | Agent terminal log (`lookup_campus_policy` tool calls) | ![Agent tool log](screenshots/10-agent-tool-log.png) |
