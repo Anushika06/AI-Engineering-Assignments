@@ -133,3 +133,18 @@ src/utils/logger.js            timestamped console logger
 tests/sample-requests.md       curl examples
 screenshots/                   screenshots
 ```
+
+## Screenshots
+
+| # | Description | Screenshot |
+| --- | --- | --- |
+| 1 | Server started (`npm start` on port 4001) | ![Server started](screenshots/00-server-started.png) |
+| 2 | Health check (`GET /v1/health` → 200) | ![Health check](screenshots/01-health.png) |
+| 3 | Request 1: Billing + account number (200) | ![Billing request](screenshots/02-request1-billing.png) |
+| 4 | Request 2: Technical fault (200) | ![Technical fault](screenshots/03-request2-technical-fault.png) |
+| 5 | Request 3: Plan change (200) | ![Plan change](screenshots/04-request3-plan-change.png) |
+| 6 | Request 4: Prompt-injection attempt (200) | ![Prompt injection](screenshots/05-request4-prompt-injection.png) |
+| 7 | Request 5: Additional out-of-scope query (200) | ![Additional request](screenshots/06-request5-additional.png) |
+| 8 | Invalid request: Bad/missing fields (400) | ![Invalid bad fields](screenshots/07-invalid-bad-fields-400.png) |
+| 9 | Invalid request: Empty body (400) | ![Invalid empty body](screenshots/08-invalid-empty-body-400.png) |
+| 10 | Upstream AI failure (502) | ![Upstream failure](screenshots/09-upstream-failure-502.png) |

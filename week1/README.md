@@ -1,4 +1,4 @@
-# AI Engineering Week 1 - Submission B
+# AI Engineering Week 1
 
 Six independent Node.js + Express backends that call Gemini. Each folder is a complete project with its own
 `package.json`, `.env.example`, README, curl examples and screenshot folder. No frontend, database, RAG, embeddings or
