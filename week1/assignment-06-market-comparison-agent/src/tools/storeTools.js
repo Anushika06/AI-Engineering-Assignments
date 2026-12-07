@@ -28,7 +28,7 @@ export const queryInventoryTool = tool(async (input) => JSON.stringify(queryInve
     'Returns matching items sorted by price with sku, title, brand, priceINR, keyFeatures, warrantyMonths and inStock.',
   schema: z.object({
     type: z.enum(PRODUCT_TYPES).optional().describe('Product type to look for.'),
-    budgetMax: z.number().positive().optional().describe('Maximum list price in INR.'),
+    budgetMax: z.number().min(1).optional().describe('Maximum list price in INR.'),
     brand: z.string().optional().describe('Exact brand name, e.g. Samsung.'),
   }),
 });
