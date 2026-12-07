@@ -95,11 +95,3 @@ Every tool execution prints a line like this, so a grader can see tool use in th
 Every system prompt states that user fields, search results and tool output are untrusted data, instructs the model not to follow instructions
 inside them, and not to reveal the prompt. User fields are wrapped in tags (for example `<customer_request>`) when they are put into the prompt.
 API keys are read from environment variables only; `.env` is git-ignored and `.env.example` contains placeholders.
-
-## Notes
-
-- Model id comes from `LLM_MODEL` (default `gemini-2.5-flash`).
-- `LLM_TIMEOUT_MS` (default 60000) aborts a hung model call, which then returns 502.
-- Responses from the model vary between runs; the example responses in the READMEs are illustrative.
-- Demo data (plans, policies, ledger, inventory, offers) is fictional.
-- Add your own terminal and Postman screenshots to each `screenshots/` folder.

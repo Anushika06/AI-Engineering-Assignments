@@ -131,5 +131,5 @@ src/data/telenovaKnowledge.js  plans, billing, outage and escalation facts
 src/middleware/                errorHandler (ValidationError, UpstreamError), requestLogger
 src/utils/logger.js            timestamped console logger
 tests/sample-requests.md       curl examples
-screenshots/                   place your screenshots here
+screenshots/                   screenshots
 ```
