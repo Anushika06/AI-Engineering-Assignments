@@ -62,3 +62,7 @@ Refreshing creates new ids, so the old server histories still exist but can no l
 
 ### Conversation ids sent by the browser
 ![Network](screenshots/09-network-requests.png)
+
+### Empty input
+Only spaces are typed, so **Send** stays disabled and pressing Enter sends no request.
+![Empty input](screenshots/10-empty-input.png)
