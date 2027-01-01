@@ -50,7 +50,7 @@ Storing messages does not give the model memory. It remembers only because they 
 
 ## Tests
 
-`npm test` in `server` runs with the model stubbed. It needs MongoDB on `127.0.0.1:27017` (or set `TEST_MONGO_URI`) and drops that test database. It replaces the Map tests from Assignment 01, which stay with that folder.
+`npm test` in `server` runs with the model stubbed. It needs MongoDB on `127.0.0.1:27017` (or set `TEST_MONGO_URI`) and clears the data in that test database. It replaces the Map tests from Assignment 01, which stay with that folder.
 
 ## Screenshots
 

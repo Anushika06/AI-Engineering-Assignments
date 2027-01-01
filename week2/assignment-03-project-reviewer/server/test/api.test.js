@@ -26,16 +26,18 @@ async function api(path, method = "GET", body) {
   return { status: res.status, body: await res.json() };
 }
 
+const clearData = () => Promise.all(Object.values(mongoose.models).map((model) => model.deleteMany({})));
+
 before(async () => {
   await mongoose.connect(process.env.TEST_MONGO_URI || "mongodb://127.0.0.1:27017/project_reviewer_test");
-  await mongoose.connection.dropDatabase();
+  await clearData();
   server = app.listen(0);
   base = `http://127.0.0.1:${server.address().port}/api`;
 });
 
 after(async () => {
-  server.close();
-  await mongoose.connection.dropDatabase();
+  server?.close();
+  await clearData();
   await mongoose.disconnect();
 });
 

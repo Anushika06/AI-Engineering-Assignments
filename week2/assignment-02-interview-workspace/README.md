@@ -48,7 +48,7 @@ A review is a database record shown back to the user. It is never sent to the mo
 
 ## Tests
 
-`npm test` in `server` runs the endpoints with the model stubbed. It needs MongoDB on `127.0.0.1:27017` (or set `TEST_MONGO_URI`) and drops that test database.
+`npm test` in `server` runs the endpoints with the model stubbed. It needs MongoDB on `127.0.0.1:27017` (or set `TEST_MONGO_URI`) and clears the data in that test database.
 
 ## Screenshots
 

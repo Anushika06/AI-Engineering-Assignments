@@ -16,17 +16,19 @@ llm.invoke = async () => {
   return { text: reply };
 };
 
+const clearData = () => Promise.all(Object.values(mongoose.models).map((model) => model.deleteMany({})));
+
 before(async () => {
   await mongoose.connect(process.env.TEST_MONGO_URI || "mongodb://127.0.0.1:27017/studypilot_test");
-  await mongoose.connection.dropDatabase();
+  await clearData();
   await StudyPlan.init();
   server = app.listen(0);
   base = `http://127.0.0.1:${server.address().port}/api/plans`;
 });
 
 after(async () => {
-  server.close();
-  await mongoose.connection.dropDatabase();
+  server?.close();
+  await clearData();
   await mongoose.disconnect();
 });
 

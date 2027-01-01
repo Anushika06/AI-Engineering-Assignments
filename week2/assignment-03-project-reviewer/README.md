@@ -46,7 +46,7 @@ The rubric and instructions go in the system prompt. The submission is sent sepa
 
 ## Tests
 
-`npm test` in `server` runs the endpoints with the model stubbed. It needs MongoDB on `127.0.0.1:27017` (or set `TEST_MONGO_URI`) and drops that test database.
+`npm test` in `server` runs the endpoints with the model stubbed. It needs MongoDB on `127.0.0.1:27017` (or set `TEST_MONGO_URI`) and clears the data in that test database.
 
 ## Screenshots
 

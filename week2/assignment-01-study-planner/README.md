@@ -73,7 +73,7 @@ The prompt asks the model to stay inside the daily limit, but a prompt cannot gu
 
 ## Tests
 
-`npm test` in `server` covers the date rules and the endpoints with the model stubbed. It needs MongoDB on `127.0.0.1:27017` (or set `TEST_MONGO_URI`) and drops that test database.
+`npm test` in `server` covers the date rules and the endpoints with the model stubbed. It needs MongoDB on `127.0.0.1:27017` (or set `TEST_MONGO_URI`) and clears the data in that test database.
 
 ## Screenshots
 
