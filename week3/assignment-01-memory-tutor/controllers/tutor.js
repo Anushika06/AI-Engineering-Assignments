@@ -2,7 +2,7 @@ import { llm } from "../services/llm.service.js";
 import { historyStore } from "../services/history.service.js";
 import { TUTOR_SYSTEM_PROMPT } from "../prompts/tutor.js";
 import { HttpError } from "../utils/errors.js";
-import { validateChat } from "../utils/validate.js";
+import { validateChat, validateId } from "../utils/validate.js";
 
 const history = historyStore();
 
@@ -36,4 +36,9 @@ export async function chat(req, res) {
 
   history.saveTurn(conversationId, prompt, response);
   res.json({ conversationId, response });
+}
+
+export function clear(req, res) {
+  history.clearConversation(validateId(req.params.id));
+  res.status(204).end();
 }
