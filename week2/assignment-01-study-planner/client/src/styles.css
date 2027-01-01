@@ -239,4 +239,7 @@ progress {
     padding: 22px;
   }
 }
-
+textarea.draft {
+  min-height: 320px;
+  font-weight: 400;
+}
