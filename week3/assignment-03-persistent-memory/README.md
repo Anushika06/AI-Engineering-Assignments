@@ -80,3 +80,26 @@ Storing messages does not give the model memory. It remembers only because they 
 
 ### Tests
 ![Tests](screenshots/09-tests.png)
+
+## Postman evidence
+
+### First turn
+![First turn](screenshots/postman/01-first-turn.png)
+
+### Same id after a backend restart
+![Same id after a backend restart](screenshots/postman/02-after-restart.png)
+
+### Conversation list
+![Conversation list](screenshots/postman/03-list.png)
+
+### Stored messages in order
+![Stored messages in order](screenshots/postman/04-messages.png)
+
+### Unknown conversation (404)
+![Unknown conversation (404)](screenshots/postman/05-unknown.png)
+
+### Invalid conversation id (400)
+![Invalid conversation id (400)](screenshots/postman/06-invalid-input.png)
+
+### Provider failure with an invalid API key (502)
+![Provider failure with an invalid API key (502)](screenshots/postman/07-provider-failure.png)
