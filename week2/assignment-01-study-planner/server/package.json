@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "nodemon index.js",
     "start": "node index.js",
-    "test": "node --test"
+    "test": "node --test",
+    "seed": "node scripts/seed.js"
   },
   "dependencies": {
     "@langchain/google-genai": "^2.3.8",
