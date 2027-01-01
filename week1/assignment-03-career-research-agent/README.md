@@ -22,7 +22,7 @@ cp .env.example .env      # then put your real keys in .env
 | --- | --- | --- | --- |
 | `GOOGLE_API_KEY` | yes | none | Gemini API key |
 | `TAVILY_API_KEY` | yes | none | Tavily search key |
-| `LLM_MODEL` | no | `gemini-2.5-flash` | Model id |
+| `LLM_MODEL` | no | `gemini-3.5-flash-lite` | Model id |
 | `PORT` | no | `4003` | HTTP port |
 | `LLM_TIMEOUT_MS` | no | `60000` | Abort a model call after this long |
 
@@ -65,7 +65,7 @@ Example success response (HTTP 200; text and sources will differ on every run):
 {
   "success": true,
   "response": "Data Analyst salaries in India (2026)\n- Entry level: ... (source 1)\n- Mid level: ...\n\nSources\nhttps://example.com/data-analyst-salary-india\nhttps://example.org/salary-guide",
-  "meta": { "model": "gemini-2.5-flash", "latencyMs": 9120, "toolsUsed": ["web_search"] }
+  "meta": { "model": "gemini-3.5-flash-lite", "latencyMs": 9120, "toolsUsed": ["web_search"] }
 }
 ```
 

@@ -20,7 +20,7 @@ cp .env.example .env      # then put your real key in .env
 | Variable | Required | Default | Purpose |
 | --- | --- | --- | --- |
 | `GOOGLE_API_KEY` | yes | none | Gemini API key |
-| `LLM_MODEL` | no | `gemini-2.5-flash` | Model id |
+| `LLM_MODEL` | no | `gemini-3.5-flash-lite` | Model id |
 | `PORT` | no | `4002` | HTTP port |
 | `LLM_TIMEOUT_MS` | no | `60000` | Abort a model call after this long |
 
@@ -71,7 +71,7 @@ Example success response (HTTP 200; values will differ on every run):
     "suggestions": ["Add the situation and what you did to prevent a repeat."],
     "modelAnswer": "During a flash sale our checkout API began timing out ..."
   },
-  "meta": { "model": "gemini-2.5-flash", "latencyMs": 3120 }
+  "meta": { "model": "gemini-3.5-flash-lite", "latencyMs": 3120 }
 }
 ```
 

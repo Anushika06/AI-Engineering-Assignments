@@ -19,7 +19,7 @@ const secret = (name) =>
 const schema = z.object({
   GOOGLE_API_KEY: secret('GOOGLE_API_KEY'),
   TAVILY_API_KEY: secret('TAVILY_API_KEY'),
-  LLM_MODEL: withDefault('gemini-2.5-flash'),
+  LLM_MODEL: withDefault('gemini-3.5-flash-lite'),
   LLM_TIMEOUT_MS: withDefault('60000').pipe(z.coerce.number().int().min(1000)),
   PORT: withDefault('4006').pipe(z.coerce.number().int().min(1).max(65535)),
 });

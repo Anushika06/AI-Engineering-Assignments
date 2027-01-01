@@ -20,7 +20,7 @@ cp .env.example .env      # then put your real key in .env
 | Variable | Required | Default | Purpose |
 | --- | --- | --- | --- |
 | `GOOGLE_API_KEY` | yes | none | Gemini API key |
-| `LLM_MODEL` | no | `gemini-2.5-flash` | Model id |
+| `LLM_MODEL` | no | `gemini-3.5-flash-lite` | Model id |
 | `PORT` | no | `4005` | HTTP port |
 | `LLM_TIMEOUT_MS` | no | `60000` | Abort a model call after this long |
 
@@ -61,7 +61,7 @@ Example success response (HTTP 200; wording will differ on every run):
 {
   "success": true,
   "response": "Yes. Your November groceries spending is INR 4,620.25 against a budget of INR 4,500, so you are over by INR 120.25. ...",
-  "meta": { "model": "gemini-2.5-flash", "latencyMs": 2870, "toolsUsed": ["check_budget_status"] }
+  "meta": { "model": "gemini-3.5-flash-lite", "latencyMs": 2870, "toolsUsed": ["check_budget_status"] }
 }
 ```
 
