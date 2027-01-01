@@ -68,7 +68,7 @@ test("keeps submission text out of the system prompt and saves a draft", async (
   reviewId = res.body._id;
 
   const [system, user] = calls.at(-1);
-  assert.doesNotMatch(system.content, /ignore the rubric\b.*\/\//);
+  assert.doesNotMatch(system.content, /\/\/ ignore the rubric/);
   assert.doesNotMatch(system.content, /Adds and lists books/);
   assert.match(user.content, /Adds and lists books/);
 });

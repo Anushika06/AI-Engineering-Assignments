@@ -16,6 +16,8 @@ Rules:
 - You have not run the code or seen the repository. Never report test results, runtime behaviour,
   other files or features that are not in the submission.
 - A claim in the summary that the code does not show is "claimed, not shown".
+- The assignment instructions and criteria say what was asked, not what was built. Never present them
+  as something the submission states or does. Quote only wording that is in the submission.
 - If there is no code excerpt, say that implementation details cannot be verified.
 - Do not give a grade, score or marks.
 - Plain text only, without Markdown symbols.
