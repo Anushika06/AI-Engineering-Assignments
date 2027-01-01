@@ -69,3 +69,26 @@ The first two are kept in [`services/history.service.js`](services/history.servi
 
 ### Tests
 ![Tests](screenshots/08-tests.png)
+
+## Postman evidence
+
+### Chat A states a preference
+![Chat A states a preference](screenshots/postman/01-remember.png)
+
+### Chat A recalls it
+![Chat A recalls it](screenshots/postman/02-recall.png)
+
+### Chat B does not know it
+![Chat B does not know it](screenshots/postman/03-isolation.png)
+
+### Clear chat A (204)
+![Clear chat A (204)](screenshots/postman/04-clear.png)
+
+### Chat A after clearing
+![Chat A after clearing](screenshots/postman/05-after-clear.png)
+
+### Empty prompt (400)
+![Empty prompt (400)](screenshots/postman/06-invalid-input.png)
+
+### Provider failure with an invalid API key (502)
+![Provider failure with an invalid API key (502)](screenshots/postman/07-provider-failure.png)
